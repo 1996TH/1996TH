@@ -1,15 +1,13 @@
-# Ted Lee
+# Taehoon (Ted) Lee
 
-**M.S. Researcher** · PKNU [BRAIN-XAI Lab](https://sites.google.com/view/brainxai)
+I’m a PhD student in Data Engineering at Pukyong National University. I work with Prof. Hoonhee Kim in the Next-Generation AI Lab.
 
-Quantitative research on financial time series — integrating AI, quantum computing, and complex systems.
+[Homepage](https://1996th.github.io/)
 
-### Now
+### Research interests
 
-- 🔬 Quantum-classical approaches to portfolio optimization
-- 📊 Market regime analysis through the lens of complex systems
-- 📈 Systematic trading research with walk-forward validation
+Time series modeling · Representation learning · AI for decision making
 
-### Tech
+### Tools
 
-`Python` · `PyTorch` · `Qiskit` · `PennyLane` · `Docker` · `Git`
+`Python` `PyTorch` `Jupyter` `Docker` `Git`
